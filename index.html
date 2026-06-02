@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hazrul Portfolio Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+
+</head>
+
+<body>
+
+<header>
+    <h1>Portfolio Dashboard</h1>
+</header>
+
+<div class="summary">
+
+    <div class="card">
+        <h3>Portfolio Value</h3>
+        <p id="portfolioValue">$0.00</p>
+    </div>
+
+    <div class="card">
+        <h3>Total Profit/Loss</h3>
+        <p id="portfolioPL">$0.00</p>
+    </div>
+
+</div>
+
+<section class="add-stock">
+
+    <input type="text" id="ticker" placeholder="Ticker (NVDA)">
+    <input type="number" id="quantity" placeholder="Qty">
+    <input type="number" id="avgCost" placeholder="Avg Cost">
+
+    <button onclick="addStock()">
+        Add Stock
+    </button>
+
+</section>
+
+<section>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Ticker</th>
+                <th>Qty</th>
+                <th>Avg Cost</th>
+                <th>Current Price</th>
+                <th>P/L</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="portfolioTable"></tbody>
+
+    </table>
+
+</section>
+
+<section>
+
+<div id="tvchart"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Arial;
+    margin:0;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+}
+
+.summary{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+    flex:1;
+}
+
+.add-stock{
+    margin-bottom:20px;
+}
+
+input{
+    padding:10px;
+    margin-right:10px;
+    border:none;
+    border-radius:6px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:30px;
+}
+
+th,td{
+    border:1px solid #334155;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#1e293b;
+}
+
+#tvchart{
+    height:600px;
+}
